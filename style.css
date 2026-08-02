@@ -65,3 +65,31 @@ ul {
   font-weight: 900;
   color: #f9faf8;
 }
+
+.first-block {
+  display: flex;
+  justify-content: space-around;
+  padding: 50px 100px;
+}
+.title-and-under {
+  display: flex;
+  flex-direction: column;
+  padding-right: 30px;
+}
+
+.title-and-under h1,
+.title-and-under p {
+  margin: 0;
+}
+.title-and-under p {
+  color: rgb(139, 148, 155);
+}
+#signUp-butt {
+  width: 100px;
+  height: 25px;
+  margin-top: 10px;
+  color: white;
+  background-color: rgb(6, 126, 255);
+  border-radius: 5px;
+  border-style: none;
+}
