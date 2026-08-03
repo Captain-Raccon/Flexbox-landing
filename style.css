@@ -138,6 +138,39 @@ ul {
   font-weight: 900;
   align-self: flex-end;
 }
+
+.four-block {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.active-zone {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  width: 70%;
+  background-color: rgb(45, 162, 251);
+  padding: 20px 30px;
+  color: white;
+  border-radius: 5px;
+}
+
+#button-at-bottom {
+  width: 120px;
+  height: 30px;
+  padding: 5px 10px;
+  color: white;
+  border-radius: 5px;
+  background-color: rgb(45, 162, 251);
+  border: white solid 2px;
+}
+#button-at-bottom:hover {
+  background-color: rgb(113, 113, 250);
+  transition-duration: 2s;
+}
+
 .footer {
   display: flex;
   justify-content: center;
