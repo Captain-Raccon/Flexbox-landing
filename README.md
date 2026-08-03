@@ -1,1 +1,3 @@
-# Flexbox-landing
+Данный проект это базовая практика лендинга, основанная на флексбоксах и создании веб-сайта по макету. Он не интерактивный, не включает в себя семантику и медиазапросы. Понятно, что это не уровень современной веб-разработки, но как практика данный проект превзошёл мои ожидания. Благодарю The Odin Project за макет и хороший курс, который помогает мне отточить и вспомнить свои навыки.
+///
+This project is basic landing page practice. The main focus here is the flexbox model, there are no semantic tags or media queries. It's just about flexbox and how simple it is. I finished this project and it was a pleasure to do so. I am grateful to The Odin Project for a good course (and the design). This course is very helpful for remembering the basic skills and making them better.
